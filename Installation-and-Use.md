@@ -1,5 +1,7 @@
 The following sections provide instructions on installing and configuring the Sun Nuclear Data Extraction Tools for MATLAB.  Instructions for using each function can be found under the [[ParseSNCacm]], [[ParseSNCprm]], [[ParseSNCtxt]], [[LoadProfilerDICOMReference]], [[AnalyzeProfilerFields]], and [[AnalyzeACFields]] pages.
 
+## Contents
+
 * [Installation](#installation)
 * [Compatibility](#compatibility)
 * [Requirements](#requirements)
