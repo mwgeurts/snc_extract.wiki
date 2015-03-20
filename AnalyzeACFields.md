@@ -71,8 +71,8 @@ The following structure fields are included in the return variable `results`:
 | Field | Type | Description |
 |-------|------|-------------|
 | detectors | 1386&nbsp;x&nbsp;_n_&nbsp;array | Detector data, corrected for background, relative calibration, and absolute calibration (in Gy) |
-| itheta | 360&nbsp;x&nbsp;201&nbsp;array | meshgrid of theta values |
-| iY | 360 x 201 array | meshgrid of y values |
+| itheta | 360&nbsp;x&nbsp;201&nbsp;array | Meshgrid of theta values |
+| iY | 360 x 201 array | Meshgrid of y values |
 | frames | 360 x 201 x _n_ array | Interpolated cylindrical map (theta x Y) of measured dose (in Gy) for each of _n_ fields |
 | alpha | 2 x _n_ array | Entrance (first column) and exit (second column) FWHM-defined profile center theta values (in degrees). Note, if profile edges cannot be found for a given profile, the alpha and beta values will be zero. |
 | beta | 2 x _n_ array | Entrance (first column) and exit (second column) FWHM-defined profile center Y axis values (in cm) |
