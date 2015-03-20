@@ -57,23 +57,23 @@ The following structure fields are included in `data`:
 | dmodel | string | The detector model |
 | dserial | string | The detector serial number |
 | dfirmware | string | The detector firmware |
-| dgain | double | gain |
-| dmode | string | The measurement mode |
-| dinterval | integer | collection interval, in ms |
+| dgain | double | Detector gain |
+| dmode | string | Measurement mode |
+| dinterval | integer | Collection interval, in ms |
 | mroom | string | The machine room |
 | mtype | string | The machine type |
 | mmodel | string | The machine model |
 | mserial | string | The machine S/N |
 | mbeamtype | string | The beam type |
 | collimator | 4&nbsp;x&nbsp;1&nbsp;array | Collimator values (left, right, top, bottom) in cm |
-| wangle | double | wedge angle |
-| mrate | double | array containing the dose rate, in MU/min |
-| mdose | double | containing the dose delivered, in MU |
-| mangle  | double | The gantry angle |
-| cangle | double | The collimator angle |
-| caltemp | double | calibration temperature, in C |
+| wangle | double | Wedge angle |
+| mrate | double | Dose rate, in MU/min |
+| mdose | double | Dose delivered, in MU |
+| mangle  | double | Gantry angle, in deg |
+| cangle | double | Collimator angle, in deg |
+| caltemp | double | Calibration temperature, in C |
 | bpmpbt | 3 x 1 array | Bp, Mp, and Bt calibration values |
-| dosecal | double | absolute reference chamber dose calibration, in Gy per count |
+| dosecal | double | Absolute reference chamber dose calibration, in Gy per count |
 | gain0 | 4 x 1 array | Gain ratios for amp 0 |
 | gain1 | 4 x 1 array | Gain ratios for amp 1 |
 | gain2 | 4 x 1 array | Gain ratios for amp 2 |
@@ -83,10 +83,10 @@ The following structure fields are included in `data`:
 | gain6 | 4 x 1 array | Gain ratios for amp 6 |
 | us1 | 2 x 1 array | (dist, mv) of ultrasonic point 1 calibration |
 | us2 | 2 x 1 array | (dist, mv) of ultrasonic point 2 calibration |
-| totaltime | double | total time between start/stop, in sec |
+| totaltime | double | Total time between start/stop, in sec |
 | pulsestats | 4 x 1 array | Pulse statistics (idle, mmt, idle dur, mmt dur) |
 | num | 6 x 1 array | Number of detectors (X, Y, PD, ND, Ref, Z) |
-| detspacing | double | detector spacing, in cm |
+| detspacing | double | Detector spacing, in cm |
 | background | _n_ x 1 array | Detector measured background, in counts/timetic |
 | calibration | _n_ x 1 array | Detector relative calibration |
 | ignore | _n_ x 1 array | Detector ignore flags |
