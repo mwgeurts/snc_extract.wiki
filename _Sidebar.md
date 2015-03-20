@@ -1,13 +1,16 @@
 ### General Information
 
 * [[Installation and Use]]
+* [[Troubleshooting]]
+
+### Functions
+
  * [[ParseSNCacm]]
  * [[ParseSNCprm]]
  * [[ParseSNCtxt]]
  * [[LoadProfilerDICOMReference]]
  * [[AnalyzeProfilerFields]]
  * [[AnalyzeACFields]]
-* [[Troubleshooting]]
 
 ### For Physicists
 
