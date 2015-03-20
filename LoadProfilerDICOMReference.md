@@ -44,6 +44,6 @@ refdata = LoadProfilerDICOMReference({...
 | Variable | Type | Description |
 |----------|------|-------------|
 | xdata | _n_&nbsp;x&nbsp;m&nbsp;array | X axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each input |
-| ydata | _n_&nbsp;x&nbsp;m&nbsp;array | Y axis data, where column one is the position (in cm), and columns 2:n+1 are the data for each input |
-| pdiag | _n_&nbsp;x&nbsp;m&nbsp;array | Positive diagonal data, where column one is the position (in cm), and columns 2:n+1 are the data for each input |
-| ndiag | _n_&nbsp;x&nbsp;m&nbsp;array | Negative diagonal data, where column one is the position (in cm), and columns 2:n+1 are the data for each input |
+| ydata | _n_&nbsp;x&nbsp;m&nbsp;array | Y axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each input |
+| pdiag | _n_&nbsp;x&nbsp;m&nbsp;array | Positive diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each input |
+| ndiag | _n_&nbsp;x&nbsp;m&nbsp;array | Negative diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each input |
