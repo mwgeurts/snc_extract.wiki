@@ -94,7 +94,7 @@ xlabel('negative diagonal (cm)');
 | Variable | Type | Description |
 |----------|------|-------------|
 | data | structure | Return variable either from `ParseSNCprm()` or `ParseSNCtxt()` (see the documentation for these functions for more information on the fields contained) |
-| refdata | structure | Reference profile data. The following structure fields can be incuded: `xdata` (2 x _n_+1 array), `ydata` (2 x _n_+1 array), `pdiag` (2 x _n_+1 array), and `ndiag` (2 x _n_+1 array). To compute Gamma, this structure must also include the fields `abs` (absolute gamma criterion), `dta` (distance to agreement, in the same units), and `local` (flag indicating whether to perform local or global Gamma comparison). |
+| refdata | structure | Reference profile data containing _r_ profiles. The following structure fields can be incuded: `xdata` (2 x _r_+1 array), `ydata` (2 x _r_+1 array), `pdiag` (2 x _r_+1 array), and `ndiag` (2 x _r_+1 array). To compute Gamma, this structure must also include the fields `abs` (absolute gamma criterion), `dta` (distance to agreement, in the same units), and `local` (flag indicating whether to perform local or global Gamma comparison). |
 | method | string | Flag indicating whether or not to normalize profiles when processing. Can be 'none', 'max', or 'center'.  If omitted, 'none' is assumed.  |
 
 ### Output Arguments
