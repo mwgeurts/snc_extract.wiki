@@ -65,7 +65,7 @@ The following structure fields are included in `data`:
 | mmodel | string | The machine model |
 | mserial | string | The machine S/N |
 | mbeamtype | string | The beam type |
-| collimator | 4&nbsp;x&nbsp;1 array | Collimator values (left, right, top, bottom) in cm |
+| collimator | 4&nbsp;x&nbsp;1&nbsp;array | Collimator values (left, right, top, bottom) in cm |
 | wangle | double | wedge angle |
 | mrate | double | array containing the dose rate, in MU/min |
 | mdose | double | containing the dose delivered, in MU |
