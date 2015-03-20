@@ -9,24 +9,24 @@ The following sections demonstrate the algorithms used for computing data analys
 
 ## Full Width at Half Maximum
 
-When analyzing 1-D profiles, a common approach is the Full Width at Half Maximum (FWHM) definition of field width or field edge.  The `AnalyzeProfilerFields()` and `AnalyzeACFields()` compute FWHM in the following manner.  First, the index `I` of the maximum value `C` along the profile is identified, as follows:
+When analyzing 1-D profiles, a common approach is the Full Width at Half Maximum (FWHM) definition of field width or field edge.  The `AnalyzeProfilerFields()` and `AnalyzeACFields()` compute FWHM in the following manner.  First, the index `I` of the maximum value `C` along the profile Y-dimension is identified, as follows:
 
 ```matlab
-[C, I] = max(profile);
+[C, I] = max(y);
 ```
 
 Next, the `find()` function is used to find the __highest__ lower index just below half the maximum value and the __lowest__ upper index just below half maximum.  These indices are referred to as `lI` and `uI`.  Checks are included to verify that these indices are valid.
 
 ```matlab
-lI = find(profile(1:I) < C/2, 1, 'last');
-uI = find(profile(I:end) < C/2, 1, 'first');
+lI = find(y(1:I) < C/2, 1, 'last');
+uI = find(y(I:end) < C/2, 1, 'first');
 ```
 
-Finally, spline-based interpolation is applied to find the exact position of the lower and upper half maximum values, named `l` and `u`:
+Finally, spline-based interpolation is applied to find the exact position of the lower and upper half maximum values along the X-dimension, designated here as `l` and `u`, respectively:
 
 ```matlab
-l = interp1(profile(lI-1:lI+2), theta(1, lI-1:lI+2), C/2, 'spline');
-u = interp1(profile(I+uI-3:I+uI), theta(1, I+uI-3:I+uI), C/2, 'spline');
+l = interp1(y(lI-1:lI+2), x(lI-1:lI+2), C/2, 'spline');
+u = interp1(y(I+uI-3:I+uI), x(I+uI-3:I+uI), C/2, 'spline');
 ```
 
 ## Flatness and Areal Symmetry
