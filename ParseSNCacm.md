@@ -42,7 +42,7 @@ fraction = data.beamtime / data.totaltime;
 
 | Variable | Type | Description |
 |----------|------|-------------|
-| data | structure | Parsed Sun Nuclear ArcCheck .acm data |
+| data | structure | Contents of Sun Nuclear ArcCheck .acm file parsed into a MATLAB structure |
 
 The following structure fields are included in `data`:
 
@@ -87,6 +87,6 @@ The following structure fields are included in `data`:
 | x | _n_ x 1 array | Detector spatial X coordinates, in cm |
 | y | _n_ x 1 array | Detector spatial Y coordinates, in cm |
 | theta | _n_ x 1 array | Detector spatial cylindrical coordinate, in radians |
-| background | double array | Detector measured background, in counts/msec |
-| calibration | double array | Detector relative calibration |
+| background | _n_ x 1 array | Detector measured background, in counts/msec |
+| calibration | _n_ x 1 array | Detector relative calibration |
 | data | _n_ x _m_ array | Measured detector data |
