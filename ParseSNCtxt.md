@@ -37,7 +37,7 @@ hold off;
 | Variable | Type | Description |
 |----------|------|-------------|
 | path | string | The path to the Sun Nuclear Profiler ASCII .txt files |
-| names | string<br>cell array of strings | The filenames(s) to be loaded within the path |
+| names | string<br>cell&nbsp;array&nbsp;of&nbsp;strings | The filenames(s) to be loaded within the path |
 
 ### Output Arguments
 
