@@ -47,7 +47,7 @@ When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class
 
 ## Gamma Computation
 
-Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
+The Gamma analysis performed during `AnalyzeProfilerFields()` execution is based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
 
 *&gamma; = min{&Gamma;(R<sub>m</sub>,R<sub>c</sub>}&forall;{R<sub>c</sub>}*
 
