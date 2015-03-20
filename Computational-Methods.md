@@ -1,4 +1,11 @@
-## FWHM Determination
+## Contents
+
+* [Full Width at Half Maximum](#full-width-at-half-maximum)
+* [Flatness and Areal Symmetry](#flatness-and-areal-symmetry)
+* [ArcCHECK Detector Interpolation](#arccheck-detector-interpolation)
+* [Gamma Computation](#gamma-computation)
+
+## Full Width at Half Maximum
 
 When computing the FWHM-defined edges, splines-based interpolation is applied.
 
@@ -14,7 +21,7 @@ The areal symmetry *S* is computed as follows, where *A<sub>upper</sub>* and *A<
 
 The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`, respectively.
 
-## ArcCheck Diode Interpolation
+## ArcCHECK Detector Interpolation
 
 When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class is used with a bilinear method.  
 
