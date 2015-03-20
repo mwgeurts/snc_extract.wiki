@@ -6,8 +6,6 @@ This structure uses a cylindrical coordinate system to define ArcCHECK data, whe
 
 This function has been tested with SNC Patient version 6.2.3 and .acm file rev C. 
 
-When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class is used with a bilinear method.  When computing the FWHM-defined edges, splines-based interpolation is applied.
-
 ## Contents
 
 * [Syntax](#syntax)
