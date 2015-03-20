@@ -9,11 +9,29 @@ The following sections demonstrate the algorithms used for computing data analys
 
 ## Full Width at Half Maximum
 
-When computing the FWHM-defined edges, splines-based interpolation is applied.
+When analyzing 1-D profiles, a common approach is the Full Width at Half Maximum (FWHM) definition of field width or field edge.  The `AnalyzeProfilerFields()` and `AnalyzeACFields()` compute FWHM in the following manner.  First, the index `I` of the maximum value `C` along the profile is identified, as follows:
+
+```matlab
+[C, I] = max(profile);
+```
+
+Next, the `find()` function is used to find the __highest__ lower index just below half the maximum value and the __lowest__ upper index just below half maximum.  These indices are referred to as `lI` and `uI`.  Checks are included to verify that these indices are valid.
+
+```matlab
+lI = find(profile(1:I) < C/2, 1, 'last');
+uI = find(profile(I:end) < C/2, 1, 'first');
+```
+
+Finally, spline-based interpolation is applied to find the exact position of the lower and upper half maximum values, named `l` and `u`:
+
+```matlab
+l = interp1(profile(lI-1:lI+2), theta(1, lI-1:lI+2), C/2, 'spline');
+u = interp1(profile(I+uI-3:I+uI), theta(1, I+uI-3:I+uI), C/2, 'spline');
+```
 
 ## Flatness and Areal Symmetry
 
-The Flatness and symmetry statistics describe the 1-D profiles extracted along the primary axes of measured data.  Although many definitions of these values exist in the literature, this application computes flatness and areal symmetry according to the Varian protocol.  In this formalism, flatness *F* is computed as follows, where *d<sub>max</sub>* and *d<sub>min</sub>* are the maximum and minimum values in the central 80% of the profile (defined by the FWHM): 
+Flatness and symmetry statistics describe the 1-D profiles extracted along the primary axes of measured data.  Although many definitions of these values exist in the literature, `AnalyzeProfilerFields()` computes flatness and areal symmetry according to the Varian protocol.  In this formalism, flatness *F* is computed as follows, where *d<sub>max</sub>* and *d<sub>min</sub>* are the maximum and minimum values in the central 80% of the profile (defined by the FWHM): 
 
 *F = (d<sub>max</sub> - d<sub>min</sub>) / (d<sub>max</sub> + d<sub>min</sub>)*
 
@@ -21,7 +39,7 @@ The areal symmetry *S* is computed as follows, where *A<sub>upper</sub>* and *A<
 
 *S = (A<sub>upper</sub> - A<sub>lower</sub>) / (A<sub>upper</sub> + A<sub>lower</sub>) x 2*
 
-The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`, respectively.
+The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`, respectively. 
 
 ## ArcCHECK Detector Interpolation
 
@@ -29,7 +47,7 @@ When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class
 
 ## Gamma Computation
 
-The Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
+Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
 
 *&gamma; = min{&Gamma;(R<sub>m</sub>,R<sub>c</sub>}&forall;{R<sub>c</sub>}*
 
