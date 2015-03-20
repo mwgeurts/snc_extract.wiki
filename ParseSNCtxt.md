@@ -12,22 +12,40 @@ This function has been tested with SNC Profiler version 3.3.1. Note, there are a
 ## Syntax
 
 ```matlab
-
+data = ParseSNCtxt(path, names)
 ```
 
 ### Example
 
 ```matlab
+% Load SNC ASCII data
+path = '/path/to/files/';
+name = 'Head1_G0.txt';
+data = ParseSNCtxt(path, name);
 
-
+% Plot Y axis profiles
+figure;
+hold on;
+for i = 2:length(data.ydata)
+plot(data.ydata{1}, data.ydata{i} * data.cax(i-1));
+end
+hold off;
 ```
 
 ### Input Arguments
 
 | Variable | Type | Description |
 |----------|------|-------------|
+| path | string | The path to the Sun Nuclear Profiler ASCII .txt files |
+| names | string<br>cell array of strings | The filenames(s) to be loaded within the path |
 
 ### Output Arguments
 
 | Variable | Type | Description |
 |----------|------|-------------|
+| data | structure | Contents of Sun Nuclear Profiler ASCII .txt file parsed into a MATLAB structure |
+
+The following structure fields are included in `data`:
+
+| Field | Type | Description |
+|-------|------|-------------|
