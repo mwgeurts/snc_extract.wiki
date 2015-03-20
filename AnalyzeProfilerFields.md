@@ -108,10 +108,10 @@ The following structure fields are returned in `results` and `refresults`:
 
 | Field | Type | Description |
 |-------|------|-------------|
-| xdata | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected X axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
-| ydata | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected Y axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
-| pdiag | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected positive diagonal axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
-| ndiag | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected negative diagonal axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
+| xdata | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected X axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
+| ydata | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected Y axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
+| pdiag | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected positive diagonal axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
+| ndiag | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Background/ignore flag/calibration corrected negative diagonal axis data, where column one is the position (in cm), and columns 2:_n_+1 are the dose for each frame/profile (in Gy) |
 | tdata | 2&nbsp;x&nbsp;_p_&nbsp;array | Time-dependent detector channel data, where column one is the absolute time and column two is the differential central channel response. If time dependent data is not available (i.e. `ParseSNCtxt()` data), this field is not returned. |
 | xfwhm | _n_&nbsp;x&nbsp;1&nbsp;array | X axis Full Width at Half Maximum(s) for each field. Note, if profile edges cannot be found for a given profile, the FWHM and edges values will be zero. |
 | xedges | _n_&nbsp;x&nbsp;2&nbsp;array | Left and right FWHM-defined X axis field edges |
@@ -136,11 +136,11 @@ The following additional structure fields are returned in `results` if `refdata`
 |-------|------|-------------|
 | ref  | _n_&nbsp;x&nbsp;1&nbsp;array | Index of which reference profile from `refdata` was matched to each profile in `data` |
 | corr | 4&nbsp;x&nbsp;_n_&nbsp;x&nbsp;_r_&nbsp;array | Correlation coefficient between each of _n_ `data` profiles, _r_ `refdata` reference profiles, and axis (x, y, positive, negative) |
-| xdiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | X axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
-| ydiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Y axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
-| pdiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
-| ndiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
-| xgamma | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | X axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
-| ygamma | _n_&nbsp;+&nbsp;1&nbsp;x_m_&nbsp;array | Y axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
-| pgamma  | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
-| ngamma | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
+| xdiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | X axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
+| ydiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Y axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
+| pdiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
+| ndiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
+| xgamma | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | X axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
+| ygamma | _n_+1&nbsp;x_m_&nbsp;array | Y axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
+| pgamma  | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
+| ngamma | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
