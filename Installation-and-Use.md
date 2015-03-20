@@ -11,6 +11,6 @@ The Sun Nuclear Data Extraction Tools have been validated with SNC Patient versi
 
 `AnalyzeProfilerFields()` requires the Statistics Toolbox (version 9.1 validated).
 
-The Parallel Computing toolbox and a CUDA-compatible GPU are required to run GPU based interpolation. CPU interpolation is automatically supported if not present. Parallel execution of 1-D interpolation using GPU was introduced in MATLAB R2013a, 2-D interpolation in R2013b, and 3-D interpolation in R2014a.
+The Parallel Computing toolbox and a CUDA-compatible GPU are required to run GPU based interpolation during Gamma computation. CPU interpolation is automatically supported if not present. Parallel execution of 1-D interpolation using GPU was introduced in MATLAB R2013a, 2-D interpolation in R2013b, and 3-D interpolation in R2014a.
 
 To test whether the Parallel Computing toolbox is installed and your GPU device is compatible, execute `gpuDevice(1)` in MATLAB. If successful, the response should be a CUDADevice object.
