@@ -135,7 +135,7 @@ The following additional structure fields are returned in `results` if `refdata`
 | Field | Type | Description |
 |-------|------|-------------|
 | ref  | _n_&nbsp;x&nbsp;1&nbsp;array | Index of which reference profile from `refdata` was matched to each profile in `data` |
-| corr | 4&nbsp;x&nbsp;_n_&nbsp;x&nbsp;_m_&nbsp;array | Correlation coefficient between each of _n_ `data` profiles, _m_ `refdata` reference profiles, and axis (x, y, positive, negative) |
+| corr | 4&nbsp;x&nbsp;_n_&nbsp;x&nbsp;_r_&nbsp;array | Correlation coefficient between each of _n_ `data` profiles, _r_ `refdata` reference profiles, and axis (x, y, positive, negative) |
 | xdiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | X axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
 | ydiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Y axis differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
 | pdiff | _n_&nbsp;+&nbsp;1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
