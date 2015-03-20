@@ -43,7 +43,26 @@ The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by
 
 ## ArcCHECK Detector Interpolation
 
-When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class is used with a bilinear method.  
+The Sun Nuclear ArcCHECK contains diodes positioned in a helical pattern around the cylindrical axis of the phantom.  In order for `AnalyzeACFields()` to compute profile statistics on data collected by this configuration, interpolation is required.  Because the diodes are not spaced uniformly along the radial and longitudinal axis, conventional gridded techniques cannot be implied.  
+
+`AnalyzeACFields()` uses Delaunay triangulation via MATLAB's `scatteredInterpolant` class.  Delaunay triangulation is well suited to scattered data interpolation problems because it has favorable geometric properties that produce good results, namely the rejection of sliver-shaped triangles/tetrahedra in favor of more equilateral-shaped ones and the empty circumcircle property that implicitly defines a nearest-neighbor relation between the points.  
+
+The `scatteredInterpolant` object is created by concatenating three copies of the detector `data` (offset in the `theta` axes by 360 degrees), as shown below.  Note that the bilinear method is chosen.
+
+```matlab
+scatter = scatteredInterpolant(double([theta-360, theta, theta+360]'), ...
+        double([y, y, y]'), ...
+        double([data', data', data']'), 'linear', 'linear');
+```
+
+Each identified field (or frame) is then interpolated from a scattered grid to a default grid by executing the interpolation across a full grid defined by `itheta` and `iY`, shown below.  The grid spacing is one degree by 1 mm, and can be modified by editing the `meshgrid` function call in `AnalyzeACFields()`.
+
+```matlab
+[itheta, iY] = meshgrid(0:359, -10:0.1:10);
+frames = scatter(itheta, iY);
+```
+
+All extracted profiles are then computed using this resampled dataset.
 
 ## Gamma Computation
 
