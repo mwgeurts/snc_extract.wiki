@@ -27,7 +27,7 @@ data = ParseSNCtxt(path, name);
 figure;
 hold on;
 for i = 2:length(data.ydata)
-plot(data.ydata{1}, data.ydata{i} * data.cax(i-1));
+     plot(data.ydata{1}, data.ydata{i} * data.cax(i-1));
 end
 hold off;
 ```
