@@ -1,12 +1,18 @@
 The following sections provide instructions on installing and configuring the Sun Nuclear Data Extraction Tools for MATLAB.  Instructions for using each function can be found under the [[ParseSNCacm]], [[ParseSNCprm]], [[ParseSNCtxt]], [[LoadProfilerDICOMReference]], [[AnalyzeProfilerFields]], and [[AnalyzeACFields]] pages.
 
+* [Installation](#installation)
+* [Compatibility](#compatibility)
+* [Requirements](#requirements)
+
 ## Installation 
 
 To install the Sun Nuclear Data Extraction Tools, copy all MATLAB .m files from this repository into your MATLAB path.  If installing as a submodule into another git repository, execute `git submodule add https://github.com/mwgeurts/snc_extract`.
 
 ## Compatibility
 
-The Sun Nuclear Data Extraction Tools have been validated with SNC Patient version 6.2.3 and SNC Profiler version 3.3.1.
+The Sun Nuclear Data Extraction Tools have been validated with SNC Patient version 6.2.3 and SNC Profiler version 3.3.1.  See [[Unit Testing]] for system configuration details on which these functions were validated.
+
+## Requirements
 
 `AnalyzeProfilerFields()` requires the Statistics Toolbox.
 
