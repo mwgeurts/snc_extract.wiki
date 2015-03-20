@@ -83,7 +83,7 @@ The following structure fields are included in `data`, where _n_ is the number o
 | cax | _n_ x 1 array | CAX/Normalized dose values, in cGy |
 | datatype | string | The measurement data type |
 | tics | _n_ x 1 array | Timer tics, in microseconds |
-| xdata | _n_ x _m_ array | X axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
-| ydata | _n_ x _m_ array | Y axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
-| pdiag | _n_ x _m_ array | Positive diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
-| ndiag | _n_ x _m_ array | Negative diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
+| xdata | _n_ + 1 x _m_ array | X axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
+| ydata | _n_ + 1 x _m_ array | Y axis data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
+| pdiag | _n_ + 1 x _m_ array | Positive diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
+| ndiag | _n_ + 1 x _m_ array | Negative diagonal data, where column one is the position (in cm), and columns 2:_n_+1 are the data for each measurement |
