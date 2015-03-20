@@ -1,3 +1,23 @@
+## FWHM Determination
+
+When computing the FWHM-defined edges, splines-based interpolation is applied.
+
+## Flatness and Areal Symmetry
+
+The Flatness and symmetry statistics describe the 1-D profiles extracted along the primary axes of measured data.  Although many definitions of these values exist in the literature, this application computes flatness and areal symmetry according to the Varian protocol.  In this formalism, flatness *F* is computed as follows, where *d<sub>max</sub>* and *d<sub>min</sub>* are the maximum and minimum values in the central 80% of the profile (defined by the FWHM): 
+
+*F = (d<sub>max</sub> - d<sub>min</sub>) / (d<sub>max</sub> + d<sub>min</sub>)*
+
+The areal symmetry *S* is computed as follows, where *A<sub>upper</sub>* and *A<sub>lower</sub>* are the integrated areas from the profile central axis to the 80% of the larger and smaller FWHM-defined field edges, respectively:
+
+*S = (A<sub>upper</sub> - A<sub>lower</sub>) / (A<sub>upper</sub> + A<sub>lower</sub>) x 2*
+
+The integrated areas *A<sub>upper</sub>* and *A<sub>lower</sub>* are computed by linearly interpolating the profile into 10,000 samples and summing them.  Both the central percentage (80%) of the profile and the interpolation factor (10,000) can be adjusted by editing the variables `t` and `a` in `AnalyzeProfilerFields`, respectively.
+
+## ArcCheck Diode Interpolation
+
+When computing the 2D cylindrical frame, the MATLAB `scatteredInterpolant` class is used with a bilinear method.  
+
 ## Gamma Computation
 
 The Gamma analysis is performed based on the formalism presented by D. A. Low et. al., [A technique for the quantitative evaluation of dose distributions.](http://www.ncbi.nlm.nih.gov/pubmed/9608475), Med Phys. 1998 May; 25(5): 656-61.  In this formalism, the Gamma quality index *&gamma;* is defined as follows for each point along the measured profile *R<sub>m</sub>* given the reference profile *R<sub>c</sub>*:
