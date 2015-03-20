@@ -1,5 +1,6 @@
 ### General Information
 
+* [[Home]]
 * [[Installation and Use]]
 * [[Troubleshooting]]
 
