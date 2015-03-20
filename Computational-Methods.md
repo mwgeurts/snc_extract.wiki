@@ -1,3 +1,5 @@
+The following sections demonstrate the algorithms used for computing data analysis metrics applied by the Sun Nuclear Data Extraction Tools.
+
 ## Contents
 
 * [Full Width at Half Maximum](#full-width-at-half-maximum)
