@@ -36,7 +36,7 @@ fraction = data.beamtime / data.totaltime;
 | Variable | Type | Description |
 |----------|------|-------------|
 | path | string | The path to the Sun Nuclear ArcCHECK .acm files |
-| names | string or cell array of strings | The filenames(s) to be loaded within the path |
+| names | string<br>cell array of strings | The filenames(s) to be loaded within the path |
 
 ### Output Arguments
 
