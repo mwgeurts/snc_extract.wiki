@@ -32,8 +32,62 @@ data = ParseSNCprm(path, names);
 
 | Variable | Type | Description |
 |----------|------|-------------|
+| path | string | The path to the Sun Nuclear Profiler .prm files |
+| names | string<br>cell array of strings | The filenames(s) to be loaded within the path |
 
 ### Output Arguments
 
 | Variable | Type | Description |
 |----------|------|-------------|
+| data | structure | Contents of Sun Nuclear Profiler .prm file parsed into a MATLAB structure |
+
+The following structure fields are included in `data`:
+
+| Field | Type | Description |
+|-------|------|-------------|
+| filerev | string | The file revision letter |
+| filename | string | The original filename |
+| timestamp | integer | date and time .prm file was saved |
+| description | string | The SNC description |
+| institution | string  | The institution |
+| dcal | string | The calibration file name |
+| version | string | The SNC software version |
+| dorientation | string | The detector orientation |
+| dssd | double | SSD, in cm |
+| dmodel | string | The detector model |
+| dserial | string | The detector serial number |
+| dfirmware | string | The detector firmware |
+| dgain | double | gain |
+| dmode | string | The measurement mode |
+| dinterval | integer | collection interval, in ms |
+| mroom | string | The machine room |
+| mtype | string | The machine type |
+| mmodel | string | The machine model |
+| mserial | string | The machine S/N |
+| mbeamtype | string | The beam type |
+| collimator | 4&nbsp;x&nbsp;1 array | Collimator values (left, right, top, bottom) in cm |
+| wangle | double | wedge angle |
+| mrate | double | array containing the dose rate, in MU/min |
+| mdose | double | containing the dose delivered, in MU |
+| mangle  | double | The gantry angle |
+| cangle | double | The collimator angle |
+| caltemp | double | calibration temperature, in C |
+| bpmpbt | 3 x 1 array | Bp, Mp, and Bt calibration values |
+| dosecal | double | absolute reference chamber dose calibration, in Gy per count |
+| gain0 | 4 x 1 array | Gain ratios for amp 0 |
+| gain1 | 4 x 1 array | Gain ratios for amp 1 |
+| gain2 | 4 x 1 array | Gain ratios for amp 2 |
+| gain3 | 4 x 1 array | Gain ratios for amp 3 |
+| gain4 | 4 x 1 array | Gain ratios for amp 4 |
+| gain5 | 4 x 1 array | Gain ratios for amp 5 |
+| gain6 | 4 x 1 array | Gain ratios for amp 6 |
+| us1 | 2 x 1 array | (dist, mv) of ultrasonic point 1 calibration |
+| us2 | 2 x 1 array | (dist, mv) of ultrasonic point 2 calibration |
+| totaltime | double | total time between start/stop, in sec |
+| pulsestats | 4 x 1 array | Pulse statistics (idle, mmt, idle dur, mmt dur) |
+| num | 6 x 1 array | Number of detectors (X, Y, PD, ND, Ref, Z) |
+| detspacing | double | detector spacing, in cm |
+| background | _n_ x 1 array | Detector measured background, in counts/timetic |
+| calibration | _n_ x 1 array | Detector relative calibration |
+| ignore | _n_ x 1 array | Detector ignore flags |
+| data | _n_ x _m_ array | Measured detector data |
