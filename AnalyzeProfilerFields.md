@@ -141,6 +141,6 @@ The following additional structure fields are returned in `results` if `refdata`
 | pdiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
 | ndiff | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal differences, where column one is the position (in cm), and columns 2:_n_+1 are the abs differences |
 | xgamma | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | X axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
-| ygamma | _n_+1&nbsp;x_m_&nbsp;array | Y axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
+| ygamma | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Y axis Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
 | pgamma  | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Positive diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
 | ngamma | _n_+1&nbsp;x&nbsp;_m_&nbsp;array | Negative diagonal Gamma values, where column one is the position (in cm), and columns 2:_n_+1 are the Gamma indices |
