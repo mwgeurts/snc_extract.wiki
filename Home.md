@@ -15,4 +15,5 @@ The following wiki pages contain additional information about this application. 
  * [[LoadProfilerDICOMReference]]: provides information on how to use `LoadProfilerDICOMReference()` to extract reference profiles for Sun Nuclear Profiler data from planar DICOM RT Dose files
  * [[AnalyzeProfilerFields]]: provides information on how to use `AnalyzeProfilerFields()` to compare Sun Nuclear Profiler data (parsed using `ParseSNCprm()` or `ParseSNCtxt()`) to reference profiles (extracted from `LoadProfilerDICOMReference()`)
  * [[AnalyzeACFields]]: provides information on how to use `AnalyzeACFields()` to extract individual fields from Sun Nuclear ArcCHECK data (parsed using `ParseSNCacm()`) and compute FWHM-defined centers
+ * [[CompareACDose]]: compares measured dose from ArcCHECK file exports to matching reference doses file and computes agreement statistics, such as Gamma pass rate
 * [[Troubleshooting]]: describes how to use the `Event()` function to troubleshoot and provides solutions to common problems encountered using these functions
