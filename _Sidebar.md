@@ -13,6 +13,7 @@
  * [[LoadProfilerDICOMReference]]
  * [[AnalyzeProfilerFields]]
  * [[AnalyzeACFields]]
+ * [[CompareACDose]]
 
 ### For Physicists
 
