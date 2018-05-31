@@ -99,7 +99,7 @@ The following structure fields are included in `data`, where _n_ is the number o
 |----------|------|-------------|
 | data | structure | Contents of Sun Nuclear Profiler ASCII .txt file parsed into a MATLAB structure |
 
-The following structure fields are included in `data`. Arrays have dimensions equal to `data.rows` x `data.cols`.
+The following structure fields are included in `data`. Arrays have dimensions equal to the rows x cols fields.
 
 | Field | Type | Description |
 |-------|------|-------------|
