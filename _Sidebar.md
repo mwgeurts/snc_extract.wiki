@@ -17,6 +17,3 @@
 ### For Physicists
 
 * [[Computational Methods]]
-
-### For Developers
-* [[Unit Testing]]
