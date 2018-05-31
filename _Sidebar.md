@@ -9,6 +9,7 @@
  * [[ParseSNCacm]]
  * [[ParseSNCprm]]
  * [[ParseSNCtxt]]
+ * [[ParseSNCxml]]
  * [[LoadProfilerDICOMReference]]
  * [[AnalyzeProfilerFields]]
  * [[AnalyzeACFields]]
