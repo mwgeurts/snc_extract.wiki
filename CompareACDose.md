@@ -51,11 +51,11 @@ The following structure fields are included in `results`:
 
 | Field | Type | Description |
 |----------|------|-------------|
-| GammaAbs | n element vector | absolute Gamma criteria evaluated, as a percent |
-| GammaDTA | n element vector | absolute Gamma criteria evaluated (together, with GammaAbs, this produces a 2D table of all permutations), in mm |
-| GammaRange | 2 element vector | the low and high percentage of the reference dose to be included in Gamma statistics
-| GammaLimit | 2 element vector | the number of DTAs to search when computing Gamma (for example, is GammaLimit is 2 and GammaDTA is 3, the code will search in a 6 mm radius around each measurement point)
+| GammaAbs | n&nbsp;element vector | absolute Gamma criteria evaluated, as a percent |
+| GammaDTA | n&nbsp;element vector | absolute Gamma criteria evaluated (together, with GammaAbs, this produces a 2D table of all permutations), in mm |
+| GammaRange | 2&nbsp;element vector | the low and high percentage of the reference dose to be included in Gamma statistics
+| GammaLimit | 2&nbsp;element vector | the number of DTAs to search when computing Gamma (for example, is GammaLimit is 2 and GammaDTA is 3, the code will search in a 6 mm radius around each measurement point)
 | GammaRes | int | Gamma DTA search resolution (a value of 10 and GammaDTA of 3 mm means that the code will evaluate every 0.3 mm). |
 | RefDose | string | Type of reference dose. Can be `measmax` (the reference dose will be the maximum measured dose) or `planmax` (the reference dose will be the maximum reference dose)
-| AbsRange | 2 element vector | the low and high percentage of the reference dose to be included in absolute dose difference
+| AbsRange | 2&nbsp;element vector | the low and high percentage of the reference dose to be included in absolute dose difference
 | Plans| table | statistics for each Plan matched to a dose volume | 
