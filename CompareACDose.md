@@ -39,7 +39,8 @@ As part of the analysis, this function accepts a Name/Value configuration option
 |----------|------|-------------|
 | meas | string | The path to the Sun Nuclear ArcCHECK .acm or .txt files |
 | tps | string | The path to the reference DICOM RT Plan and Dose files |
-| varargin{4:nargin} | Name/Value pairs | Name/Value pairs of analysis criteria, such as reference dose mode 'RefDose' or Gamma settings ('GammaAbs', 'GammaDTA','GammaRange'). See below for a full list of options. A plan class cell array can also be provided using 'PlanClasses', as described above. |
+| varargin{3} | n/a | reserved for future use |
+| varargin{4:nargin} | optional | Name/Value pairs of analysis criteria, such as reference dose mode 'RefDose' or Gamma settings ('GammaAbs', 'GammaDTA','GammaRange'). See below for a full list of options. A plan class cell array can also be provided using 'PlanClasses', as described above. |
 
 ### Output Arguments
 
