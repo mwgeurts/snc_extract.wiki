@@ -9,7 +9,9 @@ This function has been tested with SNC Profiler version 3.3.1. Note, there are a
 * [Syntax](#syntax)
 * [Example](#example)
 * [Input Arguments](#input-arguments)
-* [Output Arguments](#output-arguments)
+* [Output Arguments (Profiler)](#output-arguments-profiler)
+* [Output Arguments (ArcCHECK)](#output-arguments-arccheck)
+
 
 ## Syntax
 
